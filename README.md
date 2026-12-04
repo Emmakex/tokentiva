@@ -1,5 +1,14 @@
 # Tokentiva
 
+<!-- emmakex-portfolio-overview:v1 -->
+> **EN:** B2B infrastructure for preparing and managing real-world asset tokenization operations (alpha).
+>
+> **ES:** Infraestructura B2B para preparar y gestionar operaciones de tokenización de activos reales (alpha).
+
+[Public portfolio](https://github.com/Emmakex/Emmakex/blob/main/docs/PORTFOLIO.md) · [Documentation standard](https://github.com/Emmakex/Emmakex/blob/main/docs/DOCUMENTATION_STANDARD.md)
+<!-- /emmakex-portfolio-overview -->
+
+
 **Infraestructura B2B para preparar y gestionar operaciones de tokenización de activos reales (RWA).**
 
 Versión **0.6.0-alpha** · Repositorio público · Licencia propietaria.
